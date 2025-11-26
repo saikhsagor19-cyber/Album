@@ -160,7 +160,3 @@ This project is open source and available under the [MIT License](LICENSE).
 Project Link: [https://github.com/saikhsagor19-cyber/Album](https://github.com/saikhsagor19-cyber/Album)
 
 ---
-
-<div align="center">
-Made with ❤️ using React + TypeScript + Vite
-</div>
